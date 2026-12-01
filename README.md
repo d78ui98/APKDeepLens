@@ -4,7 +4,7 @@
 
 **Android security insights in full spectrum.**
 
-[Features](#features) • [Detection](#detection-at-a-glance) • [Installation](#installation) • [Usage](#usage) • [Reports](#reports)
+[Features](#features) • [Detection](#detection-at-a-glance) • [Installation](#installation) • [Usage](#usage) • [Reports](#reports) • [deepanshugajbhiye.com](https://deepanshugajbhiye.com/)
 
 *Featured at [Black Hat MEA 2023](https://blackhatmea.com/session/apkaleidoscope-android-security-insights-full-spectrum-0) and [Black Hat ASIA 2024](https://www.blackhat.com/asia-24/arsenal/schedule/index.html#apkdeeplens---android-security-insights-in-full-spectrum-37182)*
 
@@ -161,6 +161,8 @@ APKDeepLens/
 ## Contributing
 
 Feature requests, bug reports, and pull requests are welcome at [github.com/d78ui98/APKDeepLens/issues](https://github.com/d78ui98/APKDeepLens/issues).
+
+Feel free to reach out to me at https://deepanshugajbhiye.com/
 
 ---
 
